@@ -30,8 +30,10 @@ def configure_repository(
         if not file_path.exists():
             continue
         original = file_path.read_text(encoding="utf-8")
+        badge_repo = repo_name.replace("-", "--")
         replaced = (
-            original.replace(PLACEHOLDER_USER, github_user)
+            original.replace(f"badge/GitHub-{PLACEHOLDER_REPO}-", f"badge/GitHub-{badge_repo}-")
+            .replace(PLACEHOLDER_USER, github_user)
             .replace(PLACEHOLDER_REPO, repo_name)
             .replace("/blob/main/", f"/blob/{branch}/")
         )
