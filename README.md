@@ -1,9 +1,10 @@
 # AR Video Colab · 自回归长视频生成全栈开源套件
 
 [![Colab 主推理](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/liangyinli98-tech/ar-video-colab/blob/main/notebooks/AR_Video_Generation_Colab.ipynb)
+[![HF Space Live](https://img.shields.io/badge/🤗%20HF%20Space-AR%20Video%20Studio-orange)](https://huggingface.co/spaces/liangyinli/ar-video-studio)
+[![Release v0.1.0](https://img.shields.io/badge/Release-v0.1.0-blue)](https://github.com/liangyinli98-tech/ar-video-colab/releases/tag/v0.1.0)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-green.svg)](LICENSE)
 [![Diffusers](https://img.shields.io/badge/Hugging%20Face-Diffusers%20%3E%3D0.34.0-yellow)](https://github.com/huggingface/diffusers)
-[![HF Spaces](https://img.shields.io/badge/Deploy-HF%20Spaces%20Ready-orange)](spaces/README.md)
 
 面向 **Google Colab Pro / Pro+（L4 24GB / A100 40GB / A100 80GB）** 的开源**自回归（Autoregressive, AR）长视频生成**全栈工具箱：内置 **SkyReels-V2 Diffusion Forcing** 一键推理、**Self-Forcing / LongLive** 多模型对比、**PEFT LoRA 微调训练** 以及 **Hugging Face Spaces** 在线 Demo 一键部署。
 
@@ -79,9 +80,10 @@ ar-video-webui --share
 
 ---
 
-## 一键部署到 Hugging Face Spaces
+## 在线项目主页与 Hugging Face Spaces 部署
 
-项目内置了完整的 `spaces/` 部署目录（兼容 **Hugging Face ZeroGPU** `@spaces.GPU` 与专用 **L4 / A100** 硬件）：
+- **在线交互主页（免费 Static Space）**：[https://huggingface.co/spaces/liangyinli/ar-video-studio](https://huggingface.co/spaces/liangyinli/ar-video-studio)（含 3 个 Colab 一键入口与交互式 AR 参数/显存策略计算器）
+- **带 Python 后端的 Gradio Space（适用于 HF PRO / ZeroGPU / 专用 L4 & A100）**：项目同时内置了完整的 `spaces/` 部署目录，配置 Write 权限 Token 后可一键发布：
 
 ```bash
 # 设置具有 Write 权限的 HF Token 后一键创建并上传 Space
