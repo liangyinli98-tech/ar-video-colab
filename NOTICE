@@ -1,0 +1,33 @@
+THIRD-PARTY NOTICES AND ATTRIBUTION
+
+This repository's wrapper code, CLI, WebUI, Spaces template, and Google Colab
+notebooks are licensed under the MIT License (see LICENSE). The pretrained model
+checkpoints downloaded at runtime and third-party repositories remain governed
+by their respective licenses:
+
+1. SkyReels-V2 Pretrained Models (Skywork AI)
+   - Repositories:
+     * https://huggingface.co/Skywork/SkyReels-V2-DF-1.3B-540P-Diffusers
+     * https://huggingface.co/Skywork/SkyReels-V2-DF-14B-540P-Diffusers
+     * https://huggingface.co/Skywork/SkyReels-V2-DF-14B-720P-Diffusers
+   - Upstream Code: https://github.com/SkyworkAI/SkyReels-V2
+   - License: Skywork Community License
+     https://github.com/SkyworkAI/Skywork/blob/main/Skywork%20Community%20License.pdf
+
+2. Self-Forcing (Adobe Research & UT Austin)
+   - Repository: https://github.com/gdhe17/Self-Forcing
+   - Hugging Face: https://huggingface.co/gdhe17/Self-Forcing
+   - License: Apache License 2.0
+
+3. LongLive (NVIDIA / NVlabs)
+   - Repository: https://github.com/NVlabs/LongLive
+   - Hugging Face: https://huggingface.co/Efficient-Large-Model/LongLive-1.3B
+   - License: Governed by the NVlabs/LongLive repository LICENSE and upstream Wan2.1 terms.
+
+4. Wan2.1 Base Components (Alibaba Wan-AI)
+   - Hugging Face: https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B
+   - License: Apache License 2.0
+
+5. Hugging Face Diffusers, Transformers, PEFT, Gradio, BitsAndBytes
+   - Diffusers / Transformers / PEFT / Gradio: Apache License 2.0
+   - bitsandbytes: MIT License
