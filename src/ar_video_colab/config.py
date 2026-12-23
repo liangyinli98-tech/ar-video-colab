@@ -191,13 +191,13 @@ def choose_vram_strategy(
 
     # Auto selection tuned for Colab Pro / Pro+ (L4 24GB, A100 40GB, A100 80GB)
     if model_key == "1.3B-540P":
-        if vram_gb >= 32.0:
+        if vram_gb >= 50.0:
             return VRAMStrategy(
                 name="full_cuda",
                 offload_mode="none",
                 quantize_components=(),
                 enable_vae_tiling=True,
-                notes="1.3B on >=32GB GPU (e.g. A100 40GB/80GB): full GPU residency for maximum speed.",
+                notes="1.3B on >=50GB GPU (e.g. A100 80GB): full GPU residency for maximum speed.",
             )
         if vram_gb >= 18.0:
             return VRAMStrategy(
@@ -205,7 +205,7 @@ def choose_vram_strategy(
                 offload_mode="model_cpu_offload",
                 quantize_components=(),
                 enable_vae_tiling=True,
-                notes="1.3B on ~24GB GPU (e.g. L4): BF16 + model CPU offload + VAE tiling.",
+                notes="1.3B on 18-48GB GPU (L4 24GB / A100 40GB): BF16 + model CPU offload + VAE tiling (avoids UMT5+97f OOM).",
             )
         return VRAMStrategy(
             name="sequential_offload",
