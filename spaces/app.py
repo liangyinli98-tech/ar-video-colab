@@ -116,7 +116,7 @@ def _load_pipeline(repo_id: str, task: str, is_14b: bool, lora_repo: str) -> Any
             pipe.scheduler.config, flow_shift=flow_shift
         )
 
-        if not is_14b and vram_gb >= 32.0:
+        if not is_14b and vram_gb >= 50.0:
             pipe.to("cuda")
         else:
             pipe.enable_model_cpu_offload()
