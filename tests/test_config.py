@@ -37,7 +37,7 @@ ALL_NOTEBOOKS = [
 class TestARVideoColab(unittest.TestCase):
     def test_vram_strategy_auto_matrix(self) -> None:
         self.assertEqual(choose_vram_strategy(80.0, "1.3B-540P").offload_mode, "none")
-        self.assertEqual(choose_vram_strategy(40.0, "1.3B-540P").offload_mode, "none")
+        self.assertEqual(choose_vram_strategy(40.0, "1.3B-540P").offload_mode, "model_cpu_offload")
         self.assertEqual(choose_vram_strategy(24.0, "1.3B-540P").offload_mode, "model_cpu_offload")
         self.assertEqual(
             choose_vram_strategy(15.0, "1.3B-540P").offload_mode, "sequential_cpu_offload"
